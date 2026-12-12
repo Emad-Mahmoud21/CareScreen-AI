@@ -1,6 +1,6 @@
 # 🏥 CareScreen AI — Hospital AI Decision-Support System
 
-> **Graduation Project (AI part)** — Computer Science, MTI University.
+> **Graduation Project (AI part)** — AI Diploma, Instant Software Solutions.
 > Data-analysis part: [Hospital-CaseMix-Revenue-PowerBI](https://github.com/Emad-Mahmoud21/Hospital-CaseMix-Revenue-PowerBI)
 
 An authenticated **Streamlit** web app that helps hospital staff prioritise patients, with two AI modules:
