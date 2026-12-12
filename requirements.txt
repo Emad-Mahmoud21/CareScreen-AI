@@ -1,0 +1,11 @@
+streamlit
+pandas
+numpy
+scikit-learn
+xgboost
+joblib
+shap
+torch
+torchvision
+opencv-python-headless
+plotly
